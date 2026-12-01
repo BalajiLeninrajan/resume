@@ -133,7 +133,7 @@
 \resumeProjectHeading
 {\textbf{\href{https://varchar.balajileninrajan.dev}{{\small \faIcon{external-link-alt}} varchar}} $|$ \emph{Rust, WebAssembly, Preact, SQL}}{}
 \resumeItemListStart
-\resumeItem{Built a \textbf{SQL engine in Rust} that keeps a whole database in one string, with a hand-rolled lexer, parser, type checker, and a planner that makes a regex do an index scan's job}
+\resumeItem{Built a \textbf{SQL engine in Rust} that keeps a whole database in one string, with a hand-rolled lexer, parser, type checker, and a planner that replaces index scanning with regex matching}
 \resumeItem{\textbf{Fuzzed} the engine against a reference implementation, checking random CRUD sequences and predicates with proptest for identical results}
 \resumeItem{Ported the engine to \textbf{WebAssembly}, drawing each query's match spans onto the live database string so the planner's choices are visible as they run}
 \resumeItemListEnd
